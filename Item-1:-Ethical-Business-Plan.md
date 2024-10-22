@@ -17,5 +17,10 @@ Our startup is all about changing the way people organize their trips and daily 
 
 # C) Strategy with Ethical Impacts AND Ethical Safeguards: 
 
+## **C.1 : OKRs:** 
+
+### Twinkle: Our startup aims to reach 5 million active users in the next five years, becoming a top choice for travel and daily planning. If we hit this target, it could open doors for partnerships with major platforms like Google Maps. We're focusing on young professionals, families, and frequent travelers aged 18-50, primarily those with middle to upper-middle incomes. These users are tech-savvy, thrive in fast-paced settings, and prioritize convenience, personalization, and efficiency. They often rely on apps like Google Maps and Yelp for their planning needs. Key stakeholders include our users who will enjoy enhanced features, as well as local businesses, tour operators, and service providers that will gain visibility through our app. Collaborations with tech giants like Google Maps and Yelp will be essential. As our user base expands, we might attract interest for acquisition, similar to how Google acquired Waze. Additionally, government authorities could become stakeholders in regions where our app influences tourism or urban development, creating chances for collaboration while ensuring we adhere to global data privacy laws.
+
+
 
 
