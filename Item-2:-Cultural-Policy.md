@@ -29,6 +29,6 @@ In the end, Pathway Planner wants to be seen as more than just a tech company; i
 1. Innovation
 2. User-centric
 3. Collaboration
-4. Trustworthiness
-5.Continuous improvement
+4.  Trustworthiness
+5. Continuous improvement
 6. Reliability
