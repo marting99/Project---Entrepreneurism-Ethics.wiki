@@ -4,7 +4,7 @@ Pathway Planner
 # B) Long-Term Vision Statement: 
 
 ## **Goals:** 
-Pathway Planer is committed to making a tool that makes life easier by giving people personalized choices that other apps don’t provide. The main aim as a startup is to be the best place for planning trips and everyday activities. Furthermore, Pathway Planner seeks to collaborate with established services such as Google Maps and Yelp to enhance the platform's capabilities and provide users with more comprehensive, valuable recommendations.
+Pathway Planner is committed to making a tool that makes life easier by giving people personalized choices that other apps don’t provide. The main aim as a startup is to be the best place for planning trips and everyday activities. Furthermore, Pathway Planner seeks to collaborate with established services such as Google Maps and Yelp to enhance the platform's capabilities and provide users with more comprehensive, valuable recommendations.
 
 ## **Idea Origination:** 
 The concept for Pathway Planner originated from noticing how frustrated people often feel when they try to plan trips or handle everyday tasks. Even though there are many apps out there, it was clear that none of them provided really personalized recommendations and route planning that fit individual likes and needs. This became obvious when looking at how people plan their trips and activities, showing that there wasn't a complete platform that gives tailored suggestions and routes based on what users want. This gap in the market, combined with the fast growth of personalized technology, showed a chance to create a useful tool that would make planning more fun and efficient for everyone.
